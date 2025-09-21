@@ -1,0 +1,5 @@
+{
+  "name": "AI Story Illustrator",
+  "description": "A book reading platform that uses AI to automatically generate illustrations for each section of a story. Features parallel image generation, persistent history, responsive design, and export options (PDF, Markdown, HTML).",
+  "requestFramePermissions": []
+}
